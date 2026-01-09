@@ -1,0 +1,15 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = []
+solc_version = "0.7.6"
+optimizer = true
+optimizer_runs = 800
+via_ir = false
+
+[rpc_endpoints]
+megaeth = "https://carrot.megaeth.com/rpc"
+
+# Blockscout verification will be handled via --verifier blockscout flag
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
